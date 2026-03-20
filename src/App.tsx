@@ -4,7 +4,7 @@
  */
 
 import { useState } from "react";
-import { Moon, Star, Sparkles, Gift } from "lucide-react";
+import { Moon, Star, Sparkles, Gift, ArrowDown } from "lucide-react";
 import image1 from "./img1.png";
 import image2 from "./img2.png";
 import image3 from "./img3.png";
@@ -78,35 +78,10 @@ export default function App() {
 
         {/* Decorative Elements */}
         <Moon
-          className="absolute top-20 left-72 text-amber-400/30 w-32 h-32 animate-float"
-          strokeWidth={1}
-        />
-        <img
-          src={image1}
-          alt=""
-          className="absolute rounded-2xl  object-cover top-12 right-12 text-amber-400/30 w-40 h-40 animate-float"
+          className="absolute top-12 left-2 text-amber-400/30 w-32 h-32 animate-float"
           strokeWidth={1}
         />
 
-        <img
-          src={image2}
-          alt=""
-          className="absolute rounded-2xl  object-cover top-12 left-12 text-amber-400/30 w-40 h-40 animate-float"
-          strokeWidth={1}
-        />
-
-        <img
-          src={image3}
-          alt=""
-          className="absolute rounded-2xl  object-cover bottom-12 left-12 text-amber-400/30 w-40 h-40 animate-float"
-          strokeWidth={1}
-        />
-        <img
-          src={image4}
-          alt=""
-          className="absolute rounded-2xl  object-cover bottom-12 right-12 text-amber-400/30 w-40 h-40 animate-float"
-          strokeWidth={1}
-        />
         <img
           src={image5}
           alt=""
@@ -140,16 +115,45 @@ export default function App() {
         <h1 className="text-5xl md:text-7xl font-serif font-bold text-transparent bg-clip-text bg-gradient-to-b from-amber-200 to-amber-500 mb-2 drop-shadow-sm">
           JEKA Bagi-Bagi THR
         </h1>
-        <p className="text-lg md:text-xl text-emerald-200/80 max-w-md mx-auto">
+
+        <div className="grid grid-cols-2 gap-6 py-10">
+          <img
+            src={image1}
+            alt=""
+            className=" rounded-2xl  object-cover top-12 right-12 text-amber-400/30 w-full h-40 animate-float"
+            strokeWidth={1}
+          />
+
+          <img
+            src={image2}
+            alt=""
+            className=" rounded-2xl  object-cover top-12 left-12 text-amber-400/30 w-full h-40 animate-float"
+            strokeWidth={1}
+          />
+
+          <img
+            src={image3}
+            alt=""
+            className=" rounded-2xl  object-cover top-32 left-12 text-amber-400/30 w-full h-40 animate-float"
+            strokeWidth={1}
+          />
+          <img
+            src={image4}
+            alt=""
+            className=" rounded-2xl  object-cover top-32 right-12 text-amber-400/30 w-full h-40 animate-float"
+            strokeWidth={1}
+          />
+        </div>
+        <p className="text-lg  text-emerald-200/80 max-w-lg mx-auto">
           Putar roda keberuntunganmu dan dapatkan THR jutaan rupiah!
         </p>
-        <p className="text-lg md:text-xl text-emerald-200/80 max-w-md mx-auto">
+        <p className="text-lg  text-emerald-200/80 max-w-lg mx-auto">
           (Yang dapat ss setelah itu kirim ke thareq untuk claim thr)
         </p>
       </div>
 
       {/* Wheel Container */}
-      <div className="relative z-10 w-full max-w-[340px] md:max-w-[420px] aspect-square">
+      <div className="relative mt-24 z-10 w-full max-w-[340px] md:max-w-[420px] aspect-square">
         {/* Pointer */}
         <div className="absolute -top-6 left-1/2 -translate-x-1/2 z-20 drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)]">
           <svg
